@@ -1,0 +1,14 @@
+{
+  "fit_secs": 267,
+  "open_test": {
+    "penalty_score": -0.5596579693828315,
+    "accuracy": 0.7853215972394836,
+    "macro_f1": 0.4632237458474636
+  },
+  "hidden_test": {
+    "penalty_score": -0.7179934965726285,
+    "accuracy": 0.7403857937694551,
+    "macro_f1": 0.4914440586397891
+  },
+  "leaderboard_rank": 13
+}

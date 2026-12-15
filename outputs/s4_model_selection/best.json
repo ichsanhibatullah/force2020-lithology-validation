@@ -1,0 +1,5 @@
+{
+  "best_variant": "B_no_loc_drill",
+  "best_decode": "penalty_decode",
+  "rule": "Tie-break decided before scoring any test set: A_baseline (-0.6876) and B_no_loc_drill (-0.6881) are within 0.0005, far inside one fold std (~0.05). Prefer the model without X/Y location and drilling/well-identity features, since it cannot memorise wells and doubles halite recall (0.10 -> 0.20) in blind-well CV."
+}

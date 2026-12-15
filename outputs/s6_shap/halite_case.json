@@ -1,0 +1,42 @@
+{
+  "baseline": {
+    "mean_p_halite": 0.01018956366092462,
+    "mean_p_shale": 0.8788074537092605,
+    "top_towards_shale": {
+      "FORMATION_CAT": -0.574,
+      "Y_LOC": -0.54,
+      "MUDWEIGHT": -0.33,
+      "X_LOC": -0.118,
+      "RHOB_DIFF": -0.093,
+      "PEF_RSTD9": -0.066
+    },
+    "top_towards_halite": {
+      "GROUP_CAT": 2.884,
+      "GR": 2.321,
+      "GR_RMEAN9": 2.249,
+      "LOG_RDEP": 0.867,
+      "DTC_RMEAN9": 0.774,
+      "LOG_RDEP_RMEAN9": 0.482
+    }
+  },
+  "final": {
+    "mean_p_halite": 0.9224119665542392,
+    "mean_p_shale": 0.029908790773763468,
+    "top_towards_shale": {
+      "FORMATION_CAT": -0.309,
+      "PEF_RMEAN9": -0.089,
+      "LOG_RDEP_RSTD9": -0.072,
+      "LOG_RDEP_DIFF": -0.069,
+      "DRHO": -0.069,
+      "PEF_RSTD9": -0.063
+    },
+    "top_towards_halite": {
+      "GROUP_CAT": 4.522,
+      "GR_RMEAN9": 3.948,
+      "LOG_RDEP_RMEAN9": 3.303,
+      "GR": 2.815,
+      "LOG_RDEP": 1.104,
+      "DTC": 0.939
+    }
+  }
+}

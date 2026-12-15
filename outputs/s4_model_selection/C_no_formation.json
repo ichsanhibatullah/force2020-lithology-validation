@@ -1,0 +1,48 @@
+{
+  "variant": "C_no_formation",
+  "desc": "B + drop FORMATION (keep GROUP only)",
+  "n_features": 42,
+  "secs": 1038,
+  "argmax": {
+    "penalty_score": -0.7217699150200212,
+    "accuracy": 0.7245792649535118,
+    "macro_f1": 0.36943188717962866,
+    "fold_mean": -0.7217560040695611,
+    "fold_std": 0.051359201744445165,
+    "recall": {
+      "Sandstone": 0.715,
+      "Sandstone/Shale": 0.195,
+      "Shale": 0.892,
+      "Marl": 0.245,
+      "Dolomite": 0.011,
+      "Limestone": 0.656,
+      "Chalk": 0.224,
+      "Halite": 0.203,
+      "Anhydrite": 0.087,
+      "Tuff": 0.235,
+      "Coal": 0.507,
+      "Basement": 0.0
+    }
+  },
+  "penalty_decode": {
+    "penalty_score": -0.7201346249629436,
+    "accuracy": 0.7232302814753556,
+    "macro_f1": 0.3708348846887342,
+    "fold_mean": -0.720132505705361,
+    "fold_std": 0.053535853094751486,
+    "recall": {
+      "Sandstone": 0.707,
+      "Sandstone/Shale": 0.219,
+      "Shale": 0.887,
+      "Marl": 0.267,
+      "Dolomite": 0.011,
+      "Limestone": 0.643,
+      "Chalk": 0.223,
+      "Halite": 0.202,
+      "Anhydrite": 0.085,
+      "Tuff": 0.234,
+      "Coal": 0.497,
+      "Basement": 0.0
+    }
+  }
+}

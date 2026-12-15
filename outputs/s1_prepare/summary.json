@@ -1,0 +1,88 @@
+{
+  "sets": {
+    "train": {
+      "rows": 1170511,
+      "wells": 98,
+      "class_counts": {
+        "Sandstone": 168937,
+        "Sandstone/Shale": 150455,
+        "Shale": 720803,
+        "Marl": 33329,
+        "Dolomite": 1688,
+        "Limestone": 56320,
+        "Chalk": 10513,
+        "Halite": 8213,
+        "Anhydrite": 1085,
+        "Tuff": 15245,
+        "Coal": 3820,
+        "Basement": 103
+      }
+    },
+    "open_test": {
+      "rows": 136786,
+      "wells": 10,
+      "class_counts": {
+        "Sandstone": 24048,
+        "Sandstone/Shale": 17558,
+        "Shale": 83975,
+        "Marl": 3306,
+        "Dolomite": 416,
+        "Limestone": 4798,
+        "Chalk": 625,
+        "Anhydrite": 125,
+        "Tuff": 1245,
+        "Coal": 690
+      }
+    },
+    "hidden_test": {
+      "rows": 122397,
+      "wells": 10,
+      "class_counts": {
+        "Sandstone": 14045,
+        "Sandstone/Shale": 12283,
+        "Shale": 71827,
+        "Marl": 4396,
+        "Dolomite": 287,
+        "Limestone": 8374,
+        "Chalk": 2905,
+        "Halite": 6498,
+        "Anhydrite": 597,
+        "Tuff": 941,
+        "Coal": 244
+      }
+    }
+  },
+  "n_features": 51,
+  "unseen_category_rows": {
+    "open_test": {
+      "GROUP": 0,
+      "FORMATION": 0
+    },
+    "hidden_test": {
+      "GROUP": 0,
+      "FORMATION": 46
+    }
+  },
+  "train_missing_pct": {
+    "GR": 0.0,
+    "RDEP": 0.9,
+    "RMED": 3.3,
+    "DTC": 6.9,
+    "CALI": 7.5,
+    "RHOB": 13.8,
+    "DRHO": 15.6,
+    "SP": 26.2,
+    "NPHI": 34.6,
+    "BS": 41.7,
+    "PEF": 42.6,
+    "RSHA": 46.1,
+    "ROP": 54.3,
+    "RXO": 72.0,
+    "MUDWEIGHT": 73.0,
+    "DCAL": 74.5,
+    "ROPA": 83.6,
+    "RMIC": 85.0,
+    "DTS": 85.1,
+    "SGR": 94.1
+  }
+}

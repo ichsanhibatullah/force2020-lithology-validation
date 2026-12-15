@@ -1,0 +1,48 @@
+{
+  "variant": "E_wellnorm",
+  "desc": "D + per-well normalised GR, RHOB, NPHI, DTC, PEF, log RDEP",
+  "n_features": 48,
+  "secs": 1021,
+  "argmax": {
+    "penalty_score": -0.7120957214413193,
+    "accuracy": 0.7250312043201644,
+    "macro_f1": 0.419159370054819,
+    "fold_mean": -0.7121260931216915,
+    "fold_std": 0.07595795561928509,
+    "recall": {
+      "Sandstone": 0.725,
+      "Sandstone/Shale": 0.28,
+      "Shale": 0.863,
+      "Marl": 0.332,
+      "Dolomite": 0.043,
+      "Limestone": 0.705,
+      "Chalk": 0.303,
+      "Halite": 0.038,
+      "Anhydrite": 0.542,
+      "Tuff": 0.313,
+      "Coal": 0.599,
+      "Basement": 0.0
+    }
+  },
+  "penalty_decode": {
+    "penalty_score": -0.7096870512109669,
+    "accuracy": 0.7239086176891972,
+    "macro_f1": 0.42142723884310324,
+    "fold_mean": -0.7097302444558015,
+    "fold_std": 0.07978526948428975,
+    "recall": {
+      "Sandstone": 0.719,
+      "Sandstone/Shale": 0.3,
+      "Shale": 0.858,
+      "Marl": 0.358,
+      "Dolomite": 0.041,
+      "Limestone": 0.691,
+      "Chalk": 0.304,
+      "Halite": 0.038,
+      "Anhydrite": 0.542,
+      "Tuff": 0.315,
+      "Coal": 0.591,
+      "Basement": 0.0
+    }
+  }
+}

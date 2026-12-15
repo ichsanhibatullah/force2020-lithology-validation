@@ -1,0 +1,13 @@
+# Environment
+.venv/
+__pycache__/
+*.pyc
+
+# Data is not redistributed: run scripts/s0_download.sh
+data/
+
+# Large generated artefacts (regenerate with the stage scripts)
+*.parquet
+*.joblib
+*.npy
+outputs/*_log.txt

@@ -1,0 +1,48 @@
+{
+  "variant": "B_no_loc_drill",
+  "desc": "drop X/Y location and drilling/well-identity features (mud weight, bit size, ROP, missing count)",
+  "n_features": 43,
+  "secs": 1169,
+  "argmax": {
+    "penalty_score": -0.6902424453935077,
+    "accuracy": 0.7363271255033058,
+    "macro_f1": 0.4110914670020867,
+    "fold_mean": -0.6902207754158309,
+    "fold_std": 0.05244740798008329,
+    "recall": {
+      "Sandstone": 0.721,
+      "Sandstone/Shale": 0.21,
+      "Shale": 0.901,
+      "Marl": 0.237,
+      "Dolomite": 0.007,
+      "Limestone": 0.644,
+      "Chalk": 0.486,
+      "Halite": 0.206,
+      "Anhydrite": 0.103,
+      "Tuff": 0.405,
+      "Coal": 0.508,
+      "Basement": 0.0
+    }
+  },
+  "penalty_decode": {
+    "penalty_score": -0.6880861222149984,
+    "accuracy": 0.7353455029470035,
+    "macro_f1": 0.4136973958469972,
+    "fold_mean": -0.6880746039212606,
+    "fold_std": 0.05502679993493422,
+    "recall": {
+      "Sandstone": 0.713,
+      "Sandstone/Shale": 0.235,
+      "Shale": 0.895,
+      "Marl": 0.266,
+      "Dolomite": 0.005,
+      "Limestone": 0.633,
+      "Chalk": 0.485,
+      "Halite": 0.203,
+      "Anhydrite": 0.103,
+      "Tuff": 0.408,
+      "Coal": 0.502,
+      "Basement": 0.0
+    }
+  }
+}

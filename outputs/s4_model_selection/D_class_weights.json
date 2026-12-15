@@ -1,0 +1,48 @@
+{
+  "variant": "D_class_weights",
+  "desc": "C + sqrt-balanced class weights",
+  "n_features": 42,
+  "secs": 1021,
+  "argmax": {
+    "penalty_score": -0.7269038906938935,
+    "accuracy": 0.7213174416985402,
+    "macro_f1": 0.4675784533978708,
+    "fold_mean": -0.7268941139123348,
+    "fold_std": 0.06740085012204515,
+    "recall": {
+      "Sandstone": 0.721,
+      "Sandstone/Shale": 0.264,
+      "Shale": 0.857,
+      "Marl": 0.314,
+      "Dolomite": 0.012,
+      "Limestone": 0.715,
+      "Chalk": 0.414,
+      "Halite": 0.309,
+      "Anhydrite": 0.715,
+      "Tuff": 0.283,
+      "Coal": 0.608,
+      "Basement": 0.0
+    }
+  },
+  "penalty_decode": {
+    "penalty_score": -0.725497133303318,
+    "accuracy": 0.7192175041498969,
+    "macro_f1": 0.46886857391961523,
+    "fold_mean": -0.7254998422674417,
+    "fold_std": 0.07114052135409318,
+    "recall": {
+      "Sandstone": 0.715,
+      "Sandstone/Shale": 0.288,
+      "Shale": 0.85,
+      "Marl": 0.339,
+      "Dolomite": 0.012,
+      "Limestone": 0.7,
+      "Chalk": 0.415,
+      "Halite": 0.304,
+      "Anhydrite": 0.713,
+      "Tuff": 0.283,
+      "Coal": 0.598,
+      "Basement": 0.0
+    }
+  }
+}
