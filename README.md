@@ -48,3 +48,7 @@ The data is not included in this repository. It is downloaded from the official 
 Bormann P., Aursand P., Dilib F., Dischington P., Manral S. 2020. FORCE Machine Learning Competition. https://github.com/bolgebrygg/Force-2020-Machine-Learning-competition ([Zenodo DOI 10.5281/zenodo.4351156](https://doi.org/10.5281/zenodo.4351156))
 
 Check the source for the data's terms of use before redistributing it.
+
+## License
+
+The code is released under the [MIT License](LICENSE). The FORCE 2020 data is not covered by it and keeps its own terms.
